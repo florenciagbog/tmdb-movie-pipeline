@@ -7,7 +7,7 @@ set -euo pipefail
 PROJECT_ID="${PROJECT_ID:-tmdb-data-engineering}"
 REGION="${REGION:-europe-west1}"           # Cloud Run + Scheduler region
 BQ_LOCATION="${BQ_LOCATION:-EU}"           # must match your BigQuery datasets
-SCHEDULE="${SCHEDULE:-0 9 * * *}"          # every day 09:00 ...
+SCHEDULE="${SCHEDULE:-0 7 * * *}"          # every day 07:00 ...
 SCHEDULE_TZ="${SCHEDULE_TZ:-Europe/Rome}"  # ... Rome time
 JOB_NAME="tmdb-pipeline"
 SCHEDULER_NAME="tmdb-pipeline-daily"

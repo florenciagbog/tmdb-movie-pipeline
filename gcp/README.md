@@ -3,7 +3,7 @@
 BigQuery version of the daily TMDB pipeline, scheduled in the cloud instead of being run by hand.
 
 ```
-Cloud Scheduler (daily 09:00 Europe/Rome)
+Cloud Scheduler (daily 07:00 Europe/Rome)
         │  HTTP POST (OAuth)
         ▼
 Cloud Run Job  tmdb-pipeline  ── reads TMDB_API_KEY from Secret Manager
